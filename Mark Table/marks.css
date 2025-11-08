@@ -1,0 +1,27 @@
+table {
+    width: 1000px;
+    margin: 0 auto;
+}
+th {
+    text-align: left;
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px;
+}
+tr:nth-child(odd) {
+    background-color: #c6d5f5;
+}
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+h1 {
+    text-align: center;
+    color: #000000;
+}
+p {
+    text-align: center;
+}

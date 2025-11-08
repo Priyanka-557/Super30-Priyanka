@@ -1,0 +1,42 @@
+a:link { color: blue; }
+a:visited { color: purple; }
+a:hover { color: red; }
+a:active { color: green; }
+
+button:hover { background: lightblue; }
+button:active { background: rgb(0, 62, 196); color: white; }
+button:disabled { background: #ccc; color: #666; }
+
+input:focus { border: 2px solid rgb(0, 113, 158); }
+input:checked { outline: 2px solid rgb(0, 166, 255); }
+input:required { background: #ffe; }
+input:valid { border: 2px solid green; }
+input:invalid { border: 2px solid red; }
+input:in-range { background: rgb(0, 255, 0); }
+input:out-of-range { background: rgb(255, 0, 0); }
+input:enabled { background: white; }
+input:disabled { background: #eee; }
+
+ul li:first-child { color: rgb(255, 0, 170); }
+ul li:last-child { color: rgb(206, 151, 0); }
+ul li:nth-child(even) { background: #ffffff; }
+ul li:nth-child(odd) { background: #b6efff; }
+#target:target { background: #00a6dd; padding: 5px; }
+
+h1
+{
+  color: #00a6dd;
+  font-size: 2em;
+  text-align: center;
+}
+
+h2
+{
+  color: #00a6dd;
+  font-size: 1.5em;
+  margin-top: 20px;
+}
+
+body {
+  background-color: rgb(238, 251, 255);
+}
